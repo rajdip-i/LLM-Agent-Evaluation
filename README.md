@@ -25,10 +25,10 @@ The goal is to explore how a local model performs across answer quality, tone, p
 Prompt
   │
   ▼
-Pydantic AI agent ──► Ollama (`llama3.2`)
+Pydantic AI agent ──► Ollama
   │
   ▼
-DeepEval metrics ───► Ollama (`llama3.2`) as the local judge
+DeepEval metrics ───► Ollama as the local judge
   │
   ▼
 Console report + evaluation_results.csv
